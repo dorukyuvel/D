@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dorukyuvel.github.io/D/sitemap.xml
